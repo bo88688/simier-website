@@ -3886,6 +3886,80 @@ button {
   }
 }
 
+/* ============================================================
+   中东家具 — Middle East Collection
+   ============================================================ */
+
+/* Hero */
+.me-hero { position:relative; height:100vh; min-height:600px; display:flex; align-items:center; overflow:hidden; background:#1a120b; }
+.me-hero__bg { position:absolute; inset:0; background-size:cover; background-position:center; }
+.me-hero__overlay { position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,0.35),rgba(0,0,0,0.55)); z-index:1; }
+.me-hero__content { position:relative; z-index:2; color:#fff; max-width:760px; padding:0 clamp(2rem,5vw,4rem); }
+.me-hero__eyebrow { font-family:var(--font-body); font-size:0.62rem; letter-spacing:0.32em; text-transform:uppercase; color:var(--color-brass); margin-bottom:1.5rem; }
+.me-hero__title { font-family:var(--font-hero); font-size:clamp(2.6rem,5.5vw,4.8rem); font-weight:400; line-height:1.08; letter-spacing:-0.01em; margin-bottom:1.5rem; }
+.me-hero__sub { font-size:1rem; line-height:1.8; color:rgba(255,255,255,0.7); max-width:520px; font-weight:300; }
+
+/* Section */
+.me-section { padding:clamp(5rem,10vw,8rem) 0; }
+.me-section--alt { background:var(--color-cream); }
+.me-section--dark { background:#1a120b; color:#fff; }
+.me-section__header { text-align:center; max-width:640px; margin:0 auto clamp(3rem,5vw,5rem); }
+.me-section__eyebrow { font-family:var(--font-body); font-size:0.6rem; letter-spacing:0.28em; text-transform:uppercase; color:var(--color-taupe); margin-bottom:1.25rem; }
+.me-section--dark .me-section__eyebrow { color:var(--color-brass); }
+.me-section__title { font-family:var(--font-display); font-size:clamp(1.6rem,3vw,2.4rem); font-weight:400; line-height:1.25; color:var(--color-charcoal); }
+.me-section--dark .me-section__title { color:#fff; }
+.me-section__body { font-size:0.93rem; line-height:2; color:#777; max-width:620px; margin:0 auto; }
+.me-section--dark .me-section__body { color:rgba(255,255,255,0.55); }
+.me-section__body p { margin-bottom:1rem; }
+
+/* Collections cards */
+.me-collections { display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem; }
+.me-collection { position:relative; aspect-ratio:3/4; border-radius:4px; overflow:hidden; background-size:cover; background-position:center; display:block; transition:transform 0.35s var(--ease-out-expo); }
+.me-collection:hover { transform:translateY(-5px); }
+.me-collection__overlay { position:absolute; inset:0; background:linear-gradient(0deg,rgba(0,0,0,0.65),rgba(0,0,0,0.08) 60%); z-index:1; }
+.me-collection__content { position:absolute; bottom:1.5rem; left:1.5rem; right:1.5rem; z-index:2; color:#fff; }
+.me-collection__content h3 { font-family:var(--font-display); font-size:1.2rem; font-weight:500; margin-bottom:0.3rem; }
+.me-collection__content p { font-size:0.78rem; color:rgba(255,255,255,0.7); line-height:1.5; }
+
+/* Product cards */
+.me-products { display:grid; grid-template-columns:repeat(4,1fr); gap:1.5rem; }
+.me-product { transition:transform 0.3s var(--ease-out-expo); }
+.me-product:hover { transform:translateY(-4px); }
+.me-product__image { width:100%; aspect-ratio:3/4; background-size:cover; background-position:center; background-color:var(--color-stone); border-radius:3px; margin-bottom:1rem; }
+.me-product__info h3 { font-family:var(--font-display-cn); font-size:1rem; font-weight:600; color:var(--color-ink); margin-bottom:0.3rem; }
+.me-product__info p { font-size:0.8rem; color:var(--color-taupe); line-height:1.6; }
+
+/* Materials */
+.me-material { display:grid; grid-template-columns:1fr 1fr; gap:clamp(3rem,6vw,5rem); align-items:center; margin-bottom:clamp(4rem,8vw,6rem); }
+.me-material:last-child { margin-bottom:0; }
+.me-material__image { aspect-ratio:4/3; background-size:cover; background-position:center; border-radius:4px; background-color:var(--color-stone); box-shadow:0 4px 24px rgba(0,0,0,0.06); }
+.me-material__text h3 { font-family:var(--font-display); font-size:1.4rem; font-weight:500; color:var(--color-charcoal); margin-bottom:1rem; }
+.me-material__text p { font-size:0.93rem; line-height:2; color:#777; margin-bottom:0.75rem; }
+
+/* CTA */
+.me-cta { text-align:center; padding:clamp(4rem,8vw,6rem) 0; background:#1a120b; color:#fff; }
+.me-cta__title { font-family:var(--font-display); font-size:clamp(1.5rem,2.8vw,2rem); font-weight:400; margin-bottom:1rem; }
+.me-cta__text { font-size:0.93rem; color:rgba(255,255,255,0.55); max-width:480px; margin:0 auto 2rem; line-height:1.8; }
+
+/* Breadcrumb */
+.me-breadcrumb { padding:1.5rem var(--container-padding); font-size:0.72rem; color:var(--color-taupe); max-width:var(--container-max); margin:0 auto; }
+.me-breadcrumb a { color:var(--color-taupe); transition:color 0.2s; }
+.me-breadcrumb a:hover { color:var(--color-charcoal); }
+.me-breadcrumb span { color:var(--color-charcoal); }
+
+/* Responsive */
+@media (max-width:900px) {
+  .me-collections { grid-template-columns:repeat(2,1fr); }
+  .me-products { grid-template-columns:repeat(2,1fr); }
+  .me-material { grid-template-columns:1fr; }
+  .me-material__image { order:-1; aspect-ratio:3/2; }
+}
+@media (max-width:540px) {
+  .me-hero__title { font-size:clamp(2rem,8vw,2.8rem); }
+  .me-collections { grid-template-columns:repeat(2,1fr); gap:0.75rem; }
+  .me-products { grid-template-columns:1fr; }
+}
+
 /* --- Lazy Load Background Images --- */
 .lazy-bg {
   background-color: var(--color-stone);

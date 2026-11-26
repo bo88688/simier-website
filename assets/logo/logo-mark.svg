@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="SIMIER">
+  <!-- SIMIER 图标：几何扶手椅（正面） -->
+  <!-- 靠背 -->
+  <rect x="22" y="14" width="52" height="42" rx="9" fill="#2C2C2C"/>
+  <!-- 座面（黄铜金点缀，呼应品牌 accent 色） -->
+  <rect x="17" y="62" width="62" height="22" rx="9" fill="#C8956C"/>
+  <!-- 两条椅腿 -->
+  <rect x="24" y="86" width="6" height="8" rx="3" fill="#2C2C2C"/>
+  <rect x="66" y="86" width="6" height="8" rx="3" fill="#2C2C2C"/>
+</svg>

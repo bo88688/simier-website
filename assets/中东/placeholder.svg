@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- 中东家具占位图：八芒星几何纹样（阿拉伯风格），图纸整理好后替换 -->
+  <defs>
+    <pattern id="star" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="#F5F0EB"/>
+      <g fill="none" stroke="#C8956C" stroke-width="1.5" opacity="0.5">
+        <!-- 八芒星（两个交错正方形） -->
+        <rect x="35" y="35" width="50" height="50"/>
+        <rect x="35" y="35" width="50" height="50" transform="rotate(45 60 60)"/>
+        <circle cx="60" cy="60" r="16"/>
+        <!-- 连接线 -->
+        <path d="M0 60 L20 60 M100 60 L120 60 M60 0 L60 20 M60 100 L60 120"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#star)"/>
+  <text x="400" y="300" text-anchor="middle" font-family="Georgia,serif" font-size="20" letter-spacing="4" fill="#B8A99A">MIDDLE EAST COLLECTION</text>
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="14" letter-spacing="2" fill="#C9BEB0">中东家具 · 图纸整理中</text>
+</svg>
