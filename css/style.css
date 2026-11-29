@@ -1576,57 +1576,67 @@ button {
 /* Mobile */
 @media (max-width: 768px) {
   :root {
-    --header-height: 4rem;
+    --header-height: 7rem;
     --announce-h: 34px;
   }
 
   .announce-bar a { font-size: 0.68rem; letter-spacing: 0.04em; }
 
-  /* Mobile nav */
-  .header__nav {
-    position: fixed;
-    top: var(--announce-h);
-    left: 0;
-    right: 0;
-    bottom: 0;
+  /* 移动端页头：logo 一行 + 导航两行直接展示，不用汉堡菜单 */
+  .header {
     background: var(--color-warm-white);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-    transition: opacity 0.4s var(--ease-out-expo), visibility 0.4s var(--ease-out-expo);
-    z-index: 999;
+    box-shadow: 0 1px 0 var(--color-border);
+  }
+  .header .header__logo,
+  .header .header__link,
+  .header .header__icon-btn {
+    color: var(--color-charcoal);
   }
 
-  .header__nav.active {
+  .header__inner {
+    height: auto;
+    min-height: var(--header-height);
+    flex-wrap: wrap;
+    align-content: center;
+    row-gap: 0.4rem;
+    padding: 0.4rem 1rem 0.6rem;
+  }
+
+  .header__logo {
+    font-size: 1.4rem;
+  }
+
+  .header__nav {
+    order: 3;
+    flex-basis: 100%;
+    width: 100%;
+    position: static;
+    display: block;
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
+    background: transparent;
   }
 
   .header__links {
-    flex-direction: column;
-    align-items: center;
-    gap: 1.1rem;
-    max-height: 100%;
-    overflow-y: auto;
-    padding: 3rem 2rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem 0.9rem;
+    padding: 0;
   }
 
   .header__link {
-    font-size: 1.35rem;
-    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-family: var(--font-body);
     text-transform: none;
-    letter-spacing: 0;
-    line-height: 1.2;
+    letter-spacing: 0.03em;
+    line-height: 1.5;
+    padding: 0.2em 0.4em;
   }
 
   .header__menu-toggle {
-    display: flex;
-    position: relative;
-    z-index: 1001;
+    display: none;
   }
 
   /* Hero */
