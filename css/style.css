@@ -3955,12 +3955,12 @@ button {
 .me-section { padding:clamp(5rem,10vw,8rem) 0; }
 .me-section--alt { background:var(--color-cream); }
 .me-section--dark { background:#1a120b; color:#fff; }
-.me-section__header { text-align:center; max-width:640px; margin:0 auto clamp(3rem,5vw,5rem); }
+.me-section__header { margin-bottom:clamp(3rem,6vw,5rem); }
 .me-section__eyebrow { font-family:var(--font-body); font-size:0.6rem; letter-spacing:0.28em; text-transform:uppercase; color:var(--color-taupe); margin-bottom:1.25rem; }
 .me-section--dark .me-section__eyebrow { color:var(--color-brass); }
 .me-section__title { font-family:var(--font-display); font-size:clamp(1.6rem,3vw,2.4rem); font-weight:400; line-height:1.25; color:var(--color-charcoal); }
 .me-section--dark .me-section__title { color:#fff; }
-.me-section__body { font-size:0.93rem; line-height:2; color:#777; max-width:620px; margin:0 auto; }
+.me-section__body { font-size:0.93rem; line-height:2; color:#777; max-width:620px; }
 .me-section--dark .me-section__body { color:rgba(255,255,255,0.55); }
 .me-section__body p { margin-bottom:1rem; }
 
